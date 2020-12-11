@@ -1,4 +1,5 @@
 Welcome to the LearnJava wiki!
 "LearningPaths":https://docs.oracle.com/javase/tutorial/tutorialLearningPaths.html
-"Learning the Java Language":https://docs.oracle.com/javase/tutorial/java/index.html
+"The Java™ Tutorials":https://docs.oracle.com/javase/tutorial/index.html
+
 
