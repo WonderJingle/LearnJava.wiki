@@ -1,4 +1,5 @@
 Welcome to the LearnJava wiki!
+"Java™ Platform, Standard Edition 8 API Specification":https://docs.oracle.com/javase/8/docs/api/index.html
 "LearningPaths":https://docs.oracle.com/javase/tutorial/tutorialLearningPaths.html
 "The Java™ Tutorials":https://docs.oracle.com/javase/tutorial/index.html
 
