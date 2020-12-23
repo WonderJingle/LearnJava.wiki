@@ -4,6 +4,7 @@ Welcome to the LearnJava wiki!
 "Shell Style Guide":https://google.github.io/styleguide/shellguide.html
 "LearningPaths":https://docs.oracle.com/javase/tutorial/tutorialLearningPaths.html
 "The Java™ Tutorials":https://docs.oracle.com/javase/tutorial/index.html
+"IntelliJ IDEA overview":https://www.jetbrains.com/help/idea/discover-intellij-idea.html#multi-platform-IDE
 
 
 
