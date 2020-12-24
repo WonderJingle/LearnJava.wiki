@@ -1,0 +1,1 @@
+1.<pre><code>Scanner in = new Scanner(System.in);</code></pre>
