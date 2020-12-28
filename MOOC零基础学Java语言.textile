@@ -50,3 +50,23 @@
 37
 
 时间限制：500ms内存限制：32000kb
+
+***
+第2周小测验
+1 写出以下代码段的执行结果：
+<pre><code>int num=34, max=30;
+if ( num >= max*2 )
+    System.out.println("zhang");
+    System.out.println("huang");
+System.out.println("zhu");</code></pre>
+2 写出以下代码段的执行结果：
+<pre><code>int limit = 100;
+int num1 = 15;
+int num2 = 40;
+if ( limit <= limit)
+{
+    if ( num1 == num2 )
+        System.out.println("lemon");
+    System.out.println("lime");
+}
+System.out.println("grape");</code></pre>
