@@ -346,7 +346,9 @@ Weak signals, readable with considerable difficulty.
 时间限制：500ms内存限制：32000kb
 
 ***
-1素数和（5分）
+第4周编程题
+
+1 素数和
 题目内容：
 
 我们认为2是第一个素数，3是第二个素数，5是第三个素数，依次类推。
@@ -383,8 +385,7 @@ Weak signals, readable with considerable difficulty.
 
 时间限制：500ms内存限制：32000kb
 
-***
-2念整数（5分）
+2 念整数
 题目内容：
 
 你的程序要读入一个整数，范围是[-100000,100000]。然后，用汉语拼音将这个整数的每一位输出出来。
